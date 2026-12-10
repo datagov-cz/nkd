@@ -4,7 +4,7 @@
     <http://www.w3.org/2004/02/skos/core#prefLabel> "30 Cache slovníků";
     <http://etl.linkedpipes.com/ontology/version> "5"^^<http://www.w3.org/2001/XMLSchema#int>;
     <http://linkedpipes.com/ontology/events/created> "2025-06-09T13:35:53.49146592"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
-    <http://linkedpipes.com/ontology/lastUpdate> "2026-10-01T07:28:07.130966738"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://linkedpipes.com/ontology/lastUpdate> "2026-12-10T01:42:26.155798093"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     <http://linkedpipes.com/ontology/profile> <https://oha02.dia.gov.cz/etl/resources/pipelines/1749468953491-0002/profile/default> .
   
   <https://oha02.dia.gov.cz/etl/resources/pipelines/1749468953491-0002/profile/default>
@@ -186,11 +186,11 @@
 }
 
 <https://oha02.dia.gov.cz/etl/resources/pipelines/1749468953491-0002/component/18f6-96f2/configuration> {
-  <https://oha02.dia.gov.cz/etl/resources/pipelines/1749468953491-0002/component/ce0f-b3d7/configuration>
+  <https://oha02.dia.gov.cz/etl/resources/pipelines/1749468953491-0002/component/18f6-96f2/configuration>
     a <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#Configuration>;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#detailLog> false;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#detailLogControl> <http://plugins.linkedpipes.com/resource/configuration/None>;
-    <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#encodeUrl> false;
+    <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#encodeUrl> true;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#encodeUrlControl> <http://plugins.linkedpipes.com/resource/configuration/None>;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#hardRedirect> true;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#hardRedirectControl> <http://plugins.linkedpipes.com/resource/configuration/None>;
@@ -468,7 +468,7 @@ WHERE {
     a <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#Configuration>;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#detailLog> false;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#detailLogControl> <http://plugins.linkedpipes.com/resource/configuration/None>;
-    <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#encodeUrl> false;
+    <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#encodeUrl> true;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#encodeUrlControl> <http://plugins.linkedpipes.com/resource/configuration/None>;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#hardRedirect> true;
     <http://plugins.linkedpipes.com/ontology/e-httpGetFiles#hardRedirectControl> <http://plugins.linkedpipes.com/resource/configuration/None>;
